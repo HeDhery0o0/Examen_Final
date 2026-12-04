@@ -1,0 +1,186 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+.principal {
+    width: 100%;
+    text-align: center;
+    padding-top: 65px;
+}
+
+.logo {
+    font-size: 90px;
+    font-weight: bold;
+    letter-spacing: -6px;
+    margin-bottom: 55px;
+}
+
+.azul {
+    color: #4285f4;
+}
+
+.rojo {
+    color: #ea4335;
+}
+
+.amarillo {
+    color: #fbbc05;
+}
+
+.verde {
+    color: #34a853;
+}
+
+.buscador {
+    width: 640px;
+    margin: auto;
+}
+
+.buscador input {
+    width: 100%;
+    height: 42px;
+    border: 1px solid #888;
+    padding: 0 10px;
+    font-size: 16px;
+}
+
+.botones {
+    margin-top: 7px;
+}
+
+.botones button {
+    padding: 9px;
+    margin: 0 2px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.pie {
+    margin-top: 110px;
+    text-align: center;
+}
+
+.enlaces {
+    margin-bottom: 25px;
+}
+
+.enlaces a {
+    color: #551a8b;
+    text-decoration: none;
+    margin: 0 13px;
+    font-size: 16px;
+}
+
+.pie p {
+    color: #555;
+    font-size: 13px;
+}
+
+.pie p a {
+    color: #551a8b;
+    text-decoration: none;
+}
+
+.superior {
+    display: flex;
+    align-items: center;
+    padding: 25px 35px;
+    gap: 35px;
+}
+
+.logoPequeno {
+    font-size: 35px;
+    font-weight: bold;
+    letter-spacing: -3px;
+    text-decoration: none;
+}
+
+.buscadorResultado {
+    display: flex;
+    width: 600px;
+    height: 42px;
+}
+
+.buscadorResultado input {
+    width: 85%;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    padding: 0 18px;
+    font-size: 15px;
+}
+
+.buscadorResultado button {
+    margin-left: 8px;
+    padding: 0 15px;
+    cursor: pointer;
+}
+
+.contenido {
+    margin-left: 165px;
+    margin-top: 20px;
+    width: 600px;
+}
+
+.cantidad {
+    color: #70757a;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.resultado {
+    margin-bottom: 25px;
+}
+
+.direccion {
+    color: #202124;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.resultado a {
+    color: #1a0dab;
+    font-size: 21px;
+    text-decoration: none;
+}
+
+.resultado a:hover {
+    text-decoration: underline;
+}
+
+.descripcion {
+    color: #4d5156;
+    font-size: 14px;
+    margin-top: 7px;
+}
+
+@media (max-width: 700px) {
+    .buscador {
+        width: 90%;
+    }
+
+    .logo {
+        font-size: 65px;
+    }
+
+    .superior {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .buscadorResultado {
+        width: 100%;
+    }
+
+    .contenido {
+        margin: 25px;
+        width: auto;
+    }
+}

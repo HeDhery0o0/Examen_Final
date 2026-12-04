@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultados de Google</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="superior">
+        <a href="index.html" class="logoPequeno">
+            <span class="azul">G</span><span class="rojo">o</span><span class="amarillo">o</span><span class="azul">g</span><span class="verde">l</span><span class="rojo">e</span>
+        </a>
+
+        <form class="buscadorResultado" action="pagina2.html" method="GET">
+            <input type="text" name="buscar" id="texto" autocomplete="off">
+            <button type="submit">Buscar</button>
+        </form>
+    </div>
+
+    <div class="contenido">
+        <p class="cantidad">Resultados de búsqueda</p>
+
+        <div class="resultado">
+            <p class="direccion">www.google.com</p>
+            <a href="#" id="resultado"></a>
+            <p class="descripcion">Resultado relacionado con tu búsqueda.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
